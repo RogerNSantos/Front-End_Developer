@@ -1,0 +1,8 @@
+code{
+    background-color: beige;
+}
+
+/*Estiliza apenas a primeira linha */
+p::first-line{
+    color: aquamarine;
+}

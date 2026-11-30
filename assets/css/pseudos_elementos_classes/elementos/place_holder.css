@@ -1,0 +1,12 @@
+code{
+    background-color: beige;
+}
+
+input::placeholder{
+    color: cadetblue;
+    font-weight: bold;
+}
+
+input{
+    color: blue;
+}

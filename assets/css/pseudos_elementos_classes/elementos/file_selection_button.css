@@ -1,0 +1,10 @@
+code{
+    background-color: bisque;
+}
+
+input::file-selector-button{
+    border: 2px solid brown;
+    background-color: blanchedalmond;
+    border-radius: 15px;
+    padding: 12px;
+}

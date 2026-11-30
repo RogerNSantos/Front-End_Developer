@@ -1,0 +1,7 @@
+code{
+    background-color: beige;
+}
+/*Altera a cor de fundo do espaço que sobra*/
+video::backdrop{
+    background-color: aqua;
+}

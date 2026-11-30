@@ -1,0 +1,14 @@
+code{
+    background-color: bisque;
+}
+
+summary::marker{
+    color: aqua;
+    content: "->";
+}
+
+li::marker{
+    color: blueviolet;
+    content: "*";
+    white-space: inherit;
+}

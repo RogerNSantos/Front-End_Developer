@@ -1,0 +1,12 @@
+code{
+    background-color: bisque;
+}
+
+::selection{
+    background-color: aquamarine;
+}
+
+.exemplo::selection{
+    background-color: brown;
+    text-transform: uppercase;
+}

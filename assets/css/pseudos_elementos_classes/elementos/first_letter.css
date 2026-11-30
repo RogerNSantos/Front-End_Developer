@@ -1,0 +1,8 @@
+code{
+    background-color: beige;
+}
+
+/*Alterar as iniciais de cada parágrafo */
+p::first-letter{
+    color: aqua;
+}
