@@ -1,0 +1,26 @@
+button{
+    background-color: #4CAF50; /* Green */
+    border: none;
+    padding: 8px 14px;
+    color: white;
+}
+
+button:hover{
+    color: darkgreen;
+    background-color: lightgreen;
+    border: 2px solid darkgreen;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.container{
+    width: 100px;
+    height: 100px;
+    background-color: antiquewhite;
+    margin-top: 10px;
+}
+
+.container:hover{
+    background-image: url(../img/dio_makethechange_logo.jpg);
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,19 @@
+button{
+    background-color: aqua;
+    color: brown;
+    padding: 8px 14px;
+    border: none;
+}
+
+button:hover{
+    color: darkgreen;
+    background-color: lightgreen;
+    border: 2px solid darkgreen;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:active{
+    background-color: darkorchid;
+    color: white;
+}

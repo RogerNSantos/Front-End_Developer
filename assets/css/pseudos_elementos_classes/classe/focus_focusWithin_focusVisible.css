@@ -1,0 +1,33 @@
+label, button{
+    display: block;
+    margin: 12px;
+    font-size: 1.5rem;
+}
+
+input, select{
+    font-size: 1.5rem;
+}
+
+input:focus{
+    outline: 2px solid red;
+    border-radius: 5px;
+}
+
+select:focus{
+    outline: 2px solid blue;
+    border-radius: 5px;
+}
+
+button:focus{
+    outline-offset: 14px;
+}
+
+button:focus-visible{
+    outline: 2px solid green;
+    outline-offset: 2px;
+}
+
+label:focus-within{
+    font-weight: bold;
+    color: aqua;
+}
