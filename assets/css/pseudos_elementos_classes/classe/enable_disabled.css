@@ -1,0 +1,9 @@
+button:disabled{
+    background-color: rgba(255, 0, 0, 0.493);
+    color: white;
+}
+
+button:enabled{
+    background-color: aquamarine;
+    color: black;
+}
