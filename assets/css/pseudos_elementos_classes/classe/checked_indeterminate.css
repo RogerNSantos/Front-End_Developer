@@ -1,0 +1,36 @@
+/*input:checked{
+    box-shadow: 0 0 5px 2px sienna;
+}
+
+input:checked + label{   
+    color: red;
+    text-decoration: line-through;
+}
+
+*/
+
+input{
+    accent-color: sienna;
+}
+
+input[type="checkbox"]:checked + label{
+    color: blue;
+    text-decoration: underline;
+}
+
+input[type="radio"]:checked + label{
+    color: greenyellow;    
+}
+
+input[type="radio"]{
+    accent-color: greenyellow;   
+}
+
+option:checked{
+    background-color: sienna;
+    color: white;
+}
+
+progress:indeterminate{ /*aplica sem valor definido no HTML*/
+    accent-color: yellow;
+}
