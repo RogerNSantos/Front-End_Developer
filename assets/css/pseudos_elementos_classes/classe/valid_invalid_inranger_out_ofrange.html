@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="valid_invalid_inranger_out_ofrange.css">
+</head>
+
+<body>
+    <h1>Peudo-classes:</h1>
+
+    <div>
+        <input name="task_01" type="checkbox">
+        <label for="task_01">:invalid</label>
+    </div>
+    <div>
+        <input name="task_02" type="checkbox">
+        <label for="task_02">:valid</label>
+    </div>
+
+    <div>
+        <input name="task_03" type="checkbox">
+        <label for="task_03">:in-range</label>
+    </div>
+
+    <div>
+        <input name="task_04" type="checkbox">
+        <label for="task_04">:out-of-range</label>
+    </div>
+
+    <hr>
+
+    <form>
+        <h3>Faça sua compra:</h3>
+        <label for="email" required>E-mail:</label>
+        <input type="email" name="email">
+        <span class="error">E-mail inválido</span>
+
+        <label for="codigo_produto">Código do Produto:</label>
+        <input type="number" name="codigo_produto" min="1000">
+        <span class="error">Código do Produto inválido</span>
+
+        <label for="cupom">Cupom de desconto:</label>
+        <input type="text" name="cupom" pattern="[a-z]" placeholder="Apenas letras minúsculas">
+        <span class="error">Cupom de desconto inválido</span>
+
+        <label for="data_nasc">Data de nascimento:</label>
+        <input type="date" name="data_nasc" min="1962-01-01" max="2026-12-31">
+        <span class="error">Data de nascimento inválida</span>
+
+        <label for="quantidade">Quantidade:</label>
+        <input type="number" name="amount" min="3" max="10">
+        <span class="error">Quantidade inválida</span>
+
+        <label>
+            <input type="checkbox" name="termos" required>
+            <span>Li e concordo com os termos e condições</span>
+        </label>
+
+        <button type="submit">Comprar</button>
+    </form>
+</body>
+
+</html>
