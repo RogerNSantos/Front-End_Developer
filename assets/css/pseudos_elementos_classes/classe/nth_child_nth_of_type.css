@@ -28,3 +28,19 @@ td + td, th +th{
 article p:nth-child(3){
     color: red;
 }
+
+li:nth-child(even){ /*Par*/
+    color:aquamarine
+}
+
+li:nth-child(odd){ /*Impar*/
+    background-color: #f2f2f2;
+}
+
+tr:nth-child(even) td{
+    background-color: #f2f2f2;
+}
+
+tr:nth-child(odd) td{
+    background-color: aqua;
+}

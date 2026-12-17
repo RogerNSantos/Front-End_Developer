@@ -1,0 +1,22 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input[type="checkbox"]:checked + label{
+    text-decoration: line-through;
+}
+
+/*
+.post h2, .post li, .post .red{
+    color: blueviolet;
+}
+*/
+
+.post :is(h2, li, .red){
+    color: brown;
+}
+
+:is(section, article, aside, nav) p{
+    background-color: aquamarine;
+    font-weight: bold;
+}
