@@ -7,33 +7,17 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    perspective: 300px;
+    perspective-origin: top;
 }
 
 .box{
     background: linear-gradient(45deg, #FC466B 0%, #3F5EFB 100%);
     width: 200px;
     height: 200px;
-    border-radius: 5px;
-    /*transform: translate(0px, -80px);/*x -> y*/   
+    border-radius: 8px;   
+    transform: rotateY(30deg);
 }
 
-.box2{
-    background: linear-gradient(45deg, #FC499B 0%, #3F5EFB 100%);
-    width: 100px;
-    height: 100px;
-    border-radius: 5px;
-}
 
-/*MATRIX - Adicionar todos em uma única função
-    scaleX();
-    skewY();
-    skewW();
-    scaleY();
-    translateX();
-    translateY();
-*/
-.box2{
-    /*transform: translate(0px, -80px);/*x -> y*/
-    perspective: 600px;
-}
 
