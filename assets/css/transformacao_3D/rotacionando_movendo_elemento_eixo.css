@@ -7,8 +7,8 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    perspective: 300px;
-    perspective-origin: top;
+    perspective: 500px;
+    
 }
 
 .box{
@@ -16,7 +16,8 @@ body{
     width: 200px;
     height: 200px;
     border-radius: 8px;   
-    transform: rotateY(30deg);
+    /*transform: rotateX(10deg) rotateY(35deg) rotateZ(40deg);*/
+    transform: translateZ(100px);
 }
 
 

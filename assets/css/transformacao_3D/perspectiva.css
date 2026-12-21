@@ -7,8 +7,10 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    perspective: 300px;
-    perspective-origin: top;
+
+    perspective: 200px;
+    perspective-origin: right top;
+    
 }
 
 .box{
