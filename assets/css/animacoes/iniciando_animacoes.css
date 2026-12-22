@@ -1,0 +1,44 @@
+
+body{
+    background-color: rgb(247, 247, 247);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    background-color: blueviolet;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    animation-name: teste;
+    animation-duration: 5s;
+}
+
+@keyframes teste{
+    0%{
+        background-color: aqua;
+        width: 400px;
+        height: 350px;
+    }
+
+    50%{
+        background-color: blue;
+        width: 200px;
+        height: 250px;
+    }
+
+    100%{
+        background-color: blueviolet;
+        width: 100px;
+        
+    }
+    /*from{
+        background-color: aqua;
+    }
+
+    to{
+        background-color: blue;
+    }*/
+}
