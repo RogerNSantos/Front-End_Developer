@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300..700&family=Redaction+35:ital,wght@0,400;0,700;1,400&display=swap');
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    background: #333;  
+    perspective: 300px;
+    flex-direction: column;
+}
+
+h1{
+    font-family: 'Quicksand';
+    font-size: 4rem;
+    text-align: center;
+    margin: 0;
+}
+
+p{
+    color: white;
+}
+
+.box{
+    background: linear-gradient(45deg, #3F5EFB, #FC466B);
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;    
+    animation: circulo 4s infinite alternate;
+    filter: blur(80px);
+    position: absolute;
+}
+
+@keyframes circulo{
+    0%{
+        transform: rotateY(30deg) rotate(-25deg) translateZ(100px);
+    }
+    25%{
+        transform: rotateY(-30deg) translateZ(100px);
+    }
+
+    50%{
+        transform: rotateX(-50deg) translateZ(-100px);
+    }
+
+    75%{
+        transform: rotateX(-50deg) translateZ(-100px);
+    }
+
+    100%{
+        transform: rotateX(20deg) translateZ(0);
+    }
+}
