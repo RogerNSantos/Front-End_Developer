@@ -1,0 +1,42 @@
+
+body{
+    background-color: rgb(247, 247, 247);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*.box:hover{
+    animation-play-state: paused;
+}
+*/
+
+.box{
+    background-color: blueviolet;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    /*animation-name: teste;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;*/
+
+    animation: teste 5s linear 2s infinite alternate;
+}
+
+@keyframes teste{
+    0%{
+        background-color: aqua;        
+    }
+
+    50%{
+        background-color: blue;        
+    }
+
+    100%{
+        background-color: violet;       
+    }
+}
