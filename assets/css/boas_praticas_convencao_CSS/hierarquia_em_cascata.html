@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hierarquia do efeito em cascata</title>
+    <link rel="stylesheet" href="hierarquia_em_cascata.css">
+</head>
+
+<body>
+    <main>
+        <h1>Hierarquia do efeito em cascata </h1>
+        <p>
+            Estabelece uma prioridade para aplicagao de uma regra de estilo,
+            caso se tenha mais de uma regra para um mesmo seletor CSS.
+        </p>
+
+        <p>Se houver um conflito, o navegador ira:</p>
+
+        <ol>
+            <li>Analisar todas as regras;</li>
+            <li>Ver o nivel de importancia na origem do elemento;</li>
+            <li>
+                Comparar a especificidade das declaragdes com mesmo
+                nivel de importancia (entra o calculo de especificidad)
+            </li>
+            <li>
+                Em caso de empate do grau de especificidade, ira olhar a
+                ordem de declarago colocada dentro dos arquivos de
+                codigo. A regra CSS que for declarada por ultimo, ira ser selecionada.
+            </li>
+        </ol>
+        <hr>
+        <h2>[Exemplo de hierarquia]</h2>
+    </main>
+</body>
+
+</html>
